@@ -25,11 +25,15 @@ baseurl: "" # the subpath of your site, e.g. /blog
 twitter_username:
 github_username: bjkawecki
 
+# Seiten-Sichtbarkeit (true = in Nav/Footer/Home wieder einblenden)
+features:
+  knowledge_management: true
+
 # Build settings
 # theme: minima
 
 theme_name: bluegreen
-description: "Dokumentation und Wissensstrukturen."
+description: "Notizen zu digitaler Didaktik, Wissensarbeit und Lernsoftware."
 author: Björn Kawecki
 plugins:
   - jekyll-feed
