@@ -1,0 +1,10 @@
+- ich würde es selbst nicht nutzen, hab probiert, aber Interesse schnell verloren.
+- bunte UI, das Durchtippen durch die Übungen finde ich langweilig, Übungen sind sehr leicht; und wenn etwas leicht ist, heißt das wahrscheinlich, dass man nicht lernt, sondern spielt.
+- habe aber zwei Bekannte, die Duolingo nutzen und mir erzählt haben, was sie gut und schlecht finden
+- sehr motivierend: Streaks, Punkte, Abzeichen, Notifications, Punkte-Boosts, wenn man bestimmte Regeln einhält, kleine Gruppen, in denen man gegen andere antritt, Freunde einladen, Freunde-Challenges.
+- Übungen sind trivial, Situationen sollen alltäglich sein, sind aber trivial; nichts Länderspezifisches, z. B. Informationen über die Kultur.
+- meine Vermutung: im vorherigen Blogeintrag habe ich darauf hingewiesen, dass Lernsoftware spezifisch sein muss. eine Lernsoftware, die viele Sprachen gleichzeitig abdeckt, so wie Duolingo ist nicht spezifisch. die Spezialität ist bei Duolingo auch nicht das Sprachenvermitteln. Im Grunde sind es immer die selben Übungen und Abläufe und Themen, egal in welcher Sprache. Wo Duolingo spezifisch ist, ist ihre Engagement-Engine, auf der die verschiedenen Sprachen bloß aufsitzen. Hier, muss man zugeben, ist Duolingo auch ziemlich gut.
+- es gibt kein objektives Zeichen für den eigenen Fortschritt; es gibt lediglich die Punkte, die man gesammelt hat (wertlos), und eine Anzeige der eigenen Wörter, was wahrscheinlich heißt, dass das die Wörter sind, die dem Anwender in den Übungen begegnet sind.
+- für Duolingo ist es sogar gut, wenn man keinen Fortschritt macht, denn das bedeutet, dass ein Nutzer auf der Plattform bleibt und weiter Punkte sammelt.
+- Duolingo hat die Reibung aus dem Lernen entfernt so weit wie möglich; das ist logisch, da Nutzer die Plattform verlassen könnten, wenn die Übungen zu schwer sind.
+- man kann wahrscheinlich einen gewissen fortschritt erzielen, aber wie wirksam und wie effektiv das Lernen mit Duolingo ist, ist fragwürdig. der kulturelle einfluss duolingos ist nicht zu ignorieren und müsste studiert werden.

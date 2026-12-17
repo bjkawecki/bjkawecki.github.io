@@ -19,8 +19,10 @@ Another requirement is that the offering must be aimed at a **German-speaking au
 
 {% assign anki = site.posts | where: "title", "Language Learning Apps Reviewed: Anki" | first %}
 {% assign babbel = site.posts | where: "title", "Language Learning Apps Reviewed: Babbel" | first %}
+{% assign duolingo = site.posts | where: "title", "Language Learning Apps Reviewed: Duolingo" | first %}
 
-| Product                                      | Russian Focus | Cost                                         | Platform |
-| :------------------------------------------- | :------------ | :------------------------------------------- | :------- |
-| [Anki]({{ site.baseurl }}{{ anki.url }})     | No            | No (except iOS)                              | all      |
-| [Babbel]({{ site.baseurl }}{{ babbel.url }}) | No            | Subscription: € 9–18/month or one-time € 300 | all      |
+| Product                                            | Russian Focus | Cost                                         | Platform |
+| :------------------------------------------------- | :------------ | :------------------------------------------- | :------- |
+| [Anki]({{ site.baseurl }}{{ anki.url }})           | No            | No (except iOS)                              | all      |
+| [Babbel]({{ site.baseurl }}{{ babbel.url }})       | No            | Subscription: € 9–18/month or one-time € 300 | all      |
+| [Duolingo]({{ site.baseurl }}{{ duolingo.url }})   | No            | Free basic tier; Super Duolingo as subscription | all   |

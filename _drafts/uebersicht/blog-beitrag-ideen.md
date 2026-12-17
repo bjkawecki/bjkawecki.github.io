@@ -2,8 +2,10 @@
 
 Idee: Was Dokumentieren ist; warum Menschen es tun (Bibel bis Firmen); Dokumentation als Zeitreise (Vergangenheit lesen / Zukunft beschreiben).
 
-Rohstoff: [`ideen/dokumentation-als-zeitreise.md`](ideen/dokumentation-als-zeitreise.md)  
-Inspiration (DocOps-Begriff, separat): [`inspiration/docops-techfinitive.md`](inspiration/docops-techfinitive.md)
+Rohstoff: noch offen (ggf. eigene Notiz unter `_drafts/wissenskultur/`)  
+Inspiration (DocOps-Begriff, separat): [`../wissenskultur/docops-techfinitive.md`](../wissenskultur/docops-techfinitive.md)
+
+Verwandt (Vermarktungs-Reihe): [`../lernsoftware/marketing-reihe-zusammenfassung.md`](../lernsoftware/marketing-reihe-zusammenfassung.md)
 
 1. Wissen als Unternehmensressource ⭐⭐⭐⭐⭐
 
