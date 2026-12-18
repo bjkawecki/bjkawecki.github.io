@@ -1,3 +1,21 @@
+# Aktueller Plan (Stand nach Teil I online)
+
+Kanonische Kurzfassung: [`marketing-reihe-zusammenfassung.md`](marketing-reihe-zusammenfassung.md)
+
+| Teil | Frage | Hinweis |
+|------|--------|---------|
+| I | Ungewöhnliches Produkt | online; deckt Lernenden-Perspektive mit ab |
+| II | Nutzer, Kunde und Entscheider (Kunde = wer zahlt) | Entwurf; inkl. früherer Teile „Institution“ + „andere Finanzierer“ |
+| III | Finanzierung ohne das Lernen zu stören | SaaS, Freemium, Werbung |
+| später | Was verkauft Lernsoftware eigentlich? | optional |
+| optional | Rational / emotional (Bernays) | eigener Strang |
+
+**Entscheidung:** Kein eigener Artikel „Der Lernende als Kunde“ (Doppelung zu I). Teil I nicht umschreiben. Teil II = Kundentypen-Karte mit Substanz (Institutionen als Hauptkontrast; Unternehmen, Förderer, optional Verlage). Lernende in II nur kurz mit Verweis auf I.
+
+Der Text darunter ist Rohstoff / ältere Planungsvarianten – bei Widerspruch gilt der aktuelle Plan oben bzw. die Zusammenfassung.
+
+---
+
 drei verschiedene Ebenen, die man trennen sollte:
 
 Was ist an Lernsoftware als Produkt besonders?
@@ -41,85 +59,43 @@ Was genau versucht man eigentlich zu vermarkten, wenn das Produkt den Kunden daz
 
 Das ist meines Erachtens der interessante Ausgangspunkt der ganzen Reihe.
 
-II. Wer ist eigentlich der Kunde?
+II. Wer ist der Kunde – und wer zahlt? (nächster Artikel)
+
+Enthält die früher getrennten Blöcke Institution + andere Finanzierer.
 
 Oder anders gefragt: ist die Lernsoftware der "erste" oder der "zweite" Ort?
 
-Hier würde ich deine vier Gruppen auseinandernehmen:
+Unterscheidung: Nutzer und Kunde/Zahler müssen nicht dieselbe Person sein.
 
-Lernende selbst
-Bildungseinrichtungen
-Unternehmen/Organisationen
-andere Finanzierer
+Gruppen in einem Artikel:
 
-Und dabei eine interessante Unterscheidung machen:
+- Lernende selbst → knapp, Verweis auf Teil I (Motivations-/Ressourcenproblem dort bereits behandelt)
+- Bildungseinrichtungen → Hauptkontrast: Lehrkräfte/Institution sehen Nutzen; Budget/Beschaffung; Mehrwert vs. Lehrbuch/Unterricht; eher Ergänzung
+- Unternehmen/Organisationen → Mitarbeiter nutzen, Firma zahlt
+- Sponsoren/Förderer → mittelbarer Nutzen; Bildung als individuelles vs. gesellschaftliches Gut; Open-Source-Analogie
+- optional Verlage → Buchbindung vs. verlags-agnostische Software
 
-Nutzer und Kunde müssen nicht dieselbe Person sein.
+Das führt zur Frage, wer welchen Nutzen sieht – und welche Argumente/Vertriebswege daraus folgen.
 
-Bei einer Lernsoftware kann der Schüler Nutzer sein, während die Schule bezahlt. Oder der Mitarbeiter nutzt die Software, während das Unternehmen bezahlt. Oder der Nutzer bezahlt selbst.
+~~III. Der Lernende als Kunde~~ — entfällt als eigener Artikel; Stoff steckt in Teil I.
 
-Das führt dann automatisch zur Frage, wer welchen Nutzen sieht.
+Rohstoff dazu (nicht noch einmal als Teil III ausbauen):
 
+Warum bezahlt jemand für etwas, bei dem er anschließend noch arbeiten muss? Fitness als Zahlungsbereitschaft. Menschen wollen durchaus lernen, aber nicht unbedingt die Ressourcen bereitstellen – das ist etwas anderes als „lernunwillig“. Zeit, Aufmerksamkeit und Geld konkurrieren mit Netflix, Social Media usw.
 
-III. Der Lernende als Kunde
+Institution und Förderer (Stoff für II, nicht eigene Teile):
 
-Das könnte ein eigener Artikel werden, weil darin ziemlich viel steckt.
+Wenn die Schule/Uni bezahlt: Lernende treffen die Kaufentscheidung nicht; Lehrkräfte und Institution müssen Nutzen erkennen; Budgets; Einpassung in Unterricht; warum Software statt Lehrbuch?
 
-Warum bezahlt jemand für etwas, bei dem er anschließend noch arbeiten muss?
+Wenn jemand anderes finanziert: Sponsoring, Fördermodelle, Unternehmen; Nutzer zahlt nicht, weil ein anderer mittelbaren Nutzen hat.
 
-Hier könnte auch dein Fitnessvergleich wieder auftauchen – diesmal nicht mehr als allgemeine Produkteigenschaft, sondern als Frage der Zahlungsbereitschaft.
+III. Finanzierung ohne das Lernen zu stören (früher u. a. „Werbung / Aufmerksamkeit“)
 
-Interessant finde ich dabei auch deinen Gedanken:
+Eigenes Teilstück nach der Kundentypen-Karte – nicht in II pressen.
 
-Menschen wollen durchaus lernen. Aber sie wollen nicht unbedingt die dafür notwendigen Ressourcen bereitstellen.
+Werbung hat bei Lernsoftware einen besonderen Widerspruch: Das Produkt braucht die Aufmerksamkeit des Nutzers – und verkauft genau diese Aufmerksamkeit. Bei Nachrichten oder Spielen störend; bei Lernsoftware gegen den Zweck gerichtet. Dazu Freemium, werbefinanziert, Premium, SaaS/Abo-Müdigkeit.
 
-Das ist etwas anderes als „Menschen sind lernunwillig“.
-
-Zeit, Aufmerksamkeit und Geld stehen miteinander in Konkurrenz. Eine Stunde Lernen konkurriert nicht nur mit Arbeit oder anderen Pflichten, sondern auch mit Netflix, Social Media, Spielen, Spaziergang usw.
-
-IV. Wenn die Schule oder Universität bezahlt
-
-Hier verändert sich das Produkt.
-
-Der Lernende ist nicht mehr derjenige, der die Kaufentscheidung trifft. Dadurch entstehen andere Anforderungen:
-
-Lehrkräfte müssen einen Nutzen erkennen.
-Die Institution muss einen Nutzen erkennen.
-Es gibt Budgets und Beschaffungsprozesse.
-Die Software muss möglicherweise in vorhandene Unterrichtsstrukturen passen.
-Es stellt sich die Frage: Warum überhaupt Software kaufen, wenn Lehrbuch und Unterricht funktionieren?
-
-Das ist eine andere Vermarktungssituation als beim direkten Verkauf an Lernende.
-
-V. Wenn jemand anderes das Lernen finanziert
-
-Hier würde ich Sponsoring, Fördermodelle und Unternehmen behandeln.
-
-Dein Open-Source-Vergleich passt hier ziemlich gut:
-
-Der unmittelbare Nutzer bezahlt nicht unbedingt, weil ein anderer Akteur einen mittelbaren Nutzen hat.
-
-Das könnte auch zu einer allgemeineren Frage führen:
-
-Wann ist Bildung ein individuelles Gut und wann ein gesellschaftliches bzw. wirtschaftliches Gut?
-
-Dein Gedanke, dass ein gebildeter Mensch wiederum anderen helfen kann, wäre hier besser aufgehoben als im ersten Artikel. Dann bekommt er einen eigenen Kontext.
-
-VI. Werbung und das Problem der Aufmerksamkeit
-
-Das würde ich tatsächlich als eigenen Artikel behandeln und nicht nur als einen Unterpunkt.
-
-Denn Werbung hat bei Lernsoftware einen besonderen Widerspruch:
-
-Das Produkt benötigt die Aufmerksamkeit des Nutzers – und gleichzeitig wird genau diese Aufmerksamkeit verkauft.
-
-Das ist konzeptionell ziemlich interessant.
-
-Bei einer Nachrichtenwebsite oder einem kostenlosen Spiel kann Werbung störend sein. Bei einer Lernsoftware ist die Störung aber direkt gegen den eigentlichen Zweck des Produkts gerichtet.
-
-Daraus könnte man dann Freemium, werbefinanzierte Angebote und Premium-Versionen betrachten.
-
-VII. Was verkauft Lernsoftware eigentlich?
+Später. Was verkauft Lernsoftware eigentlich?
 
 Das wäre für mich ein guter späterer Artikel.
 
@@ -144,22 +120,17 @@ Ein Fitnessstudio verkauft schließlich auch nicht wirklich „Gerätebenutzung�
 
 Bei Lernsoftware könnte etwas Ähnliches gelten.
 
-Eine mögliche Dramaturgie der ganzen Reihe
-
-Ich würde deshalb momentan eher diese Reihenfolge sehen:
+Dramaturgie (aktualisiert)
 
 Teil	Frage
-I	Warum ist Lernsoftware ein ungewöhnliches Produkt?
-II	Wer ist eigentlich der Kunde?
-III	Warum sollte ein Lernender dafür bezahlen?
-IV	Was verändert sich, wenn eine Institution bezahlt?
-V	Wer kann Bildung sonst noch finanzieren?
-VI	Warum Werbung bei Lernsoftware problematisch ist
-VII	Was verkauft Lernsoftware eigentlich?
+I	Warum ist Lernsoftware ein ungewöhnliches Produkt? (online; inkl. Lernenden-Perspektive)
+II	Wer ist der Kunde – und wer zahlt? (inkl. Institution + Förderer/Unternehmen/Verlage)
+III	Wie finanziert man Lernsoftware, ohne das Lernen zu stören?
+später	Was verkauft Lernsoftware eigentlich?
 
-Und danach könnte sogar noch eine zweite Ebene kommen:
+Optional danach:
 
-VIII. Wie muss Lernsoftware gestaltet sein, damit Menschen sie langfristig benutzen?
+Wie muss Lernsoftware gestaltet sein, damit Menschen sie langfristig benutzen?
 
 Das wäre dann nicht mehr primär Marketing im engeren Sinne, sondern die Verbindung von Produktgestaltung, Didaktik und Geschäftsmodell.
 
@@ -264,32 +235,13 @@ Warum sollte jemand im Jahr 2026 überhaupt Russisch lernen wollen?
 
 Und diese Frage kann Filingо nicht allein beantworten.
 
-Das könnte für die Reihe ein eigener Strang werden
+Das könnte für die Reihe ein eigener Strang werden (Bernays / Nachfrage erzeugen) – nicht Pflicht in II/III; optional neben der Kernreihe I–III.
 
-Ich würde deshalb die bisherige Reihe sogar etwas umdenken:
+Ältere Alternativ-Dramaturgie (nur Rohstoff, nicht aktueller Plan):
 
-I. Lernsoftware: Ein ungewöhnliches Produkt
-→ Was unterscheidet Lernsoftware von anderen Produkten?
+I Produkt → II Rational/emotional (Bernays) → III Kann man Lernen verkaufen? → IV Kunde → V Wer bezahlt → VI Aufmerksamkeit → VII Was verkauft …
 
-II. Rational lernen, emotional handeln
-→ Warum der rationale Nutzen des Lernens allein nicht genügt; Bernays als Kontrast.
-
-III. Kann man Lernen verkaufen?
-→ Die Schwierigkeit, eine langfristige Anstrengung als attraktives Produkt zu verkaufen.
-
-IV. Wer ist eigentlich der Kunde?
-→ Lernender, Schule, Universität, Unternehmen usw.
-
-V. Wer bezahlt eigentlich?
-→ Geschäftsmodelle, SaaS, Sponsoring, Institutionen.
-
-VI. Die Aufmerksamkeit als Problem
-→ Werbung, Freemium, Ablenkung.
-
-VII. Was verkauft Lernsoftware eigentlich?
-→ Wissen, Fähigkeit, Motivation, Struktur, Zukunftsperspektive?
-
-Und ich finde besonders interessant, dass „Rational lernen, emotional handeln“ nicht einfach ein Marketingartikel wäre. Das könnte ein sehr grundsätzlicher Beitrag über Lernen werden.
+„Rational lernen, emotional handeln“ wäre ggf. ein grundsätzlicher Beitrag über Lernen, kein Ersatz für die Kundentypen-Karte.
 
 Denn vielleicht lautet die eigentliche Frage gar nicht:
 
