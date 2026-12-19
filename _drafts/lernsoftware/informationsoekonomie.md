@@ -1,4 +1,8 @@
-# https://chatgpt.com/c/698dcf07-a0fc-8331-b401-7f13cd73ed19
+# Informationsökonomie
+
+Status: Notizen zu Didaktik und Lernsoftware, nicht zu Wissensmanagement.
+
+Quelle: https://chatgpt.com/c/698dcf07-a0fc-8331-b401-7f13cd73ed19
 
 ## 1
 „Informationsökonomie“ klingt erst einmal nach Börse und Silicon Valley, aber im Kern geht es um etwas viel Grundlegenderes: Wie gehen wir mit einer knappen Ressource um?

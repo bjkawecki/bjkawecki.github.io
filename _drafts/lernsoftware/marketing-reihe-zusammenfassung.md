@@ -19,7 +19,7 @@ Was vermarktet wird, ist im Kern klar: Werkzeuge bzw. der Zugang zu ihnen. Die o
 |------|--------|--------|
 | I | Warum ist Lernsoftware ein ungewöhnliches Produkt? | online |
 | II | Nutzer, Kunde und Entscheider (Kunde = wer zahlt) | Entwurf online (`…/lernsoftware-vermarkten-II-nutzer-kunde-entscheider`) |
-| III | Wie finanziert man Lernsoftware, ohne das Lernen zu stören? | geplant |
+| III | Geschäftsmodelle im Vergleich | online (`…/lernsoftware-vermarkten-III-geschaeftsmodelle-im-vergleich`) |
 | später | Was verkauft Lernsoftware eigentlich? | optional |
 | optional | Rational lernen, emotional handeln (Bernays / Nachfrage erzeugen) | eigener Strang, nicht Pflicht in II/III |
 
@@ -73,9 +73,21 @@ Vertiefung reiner Beschaffungsprozesse (Ausschreibung, Lehrer-Adoption im Detail
 
 ## III. Wie finanziert man Lernsoftware, ohne das Lernen zu stören?
 
-Folgt auf die Kundentypen-Karte. Hier: SaaS, Freemium, Werbung – nicht noch einmal „wer zahlt“, sondern *wie* das Geschäftsmodell zum Lernzweck passt.
+Folgt auf die Kundentypen-Karte. Hier geht es um die Finanzierungsform: SaaS, Freemium, Werbung, institutionelle Lizenz, Förderung. Die Frage ist, *wie* das Geschäftsmodell zum Lernzweck passt. Wer zahlt, ist in Teil II geklärt.
 
-SaaS und Freemium senken die Einstiegshürde und schaffen planbare Einnahmen, konkurrieren aber mit Abo-Müdigkeit. Werbung finanziert viele digitale Produkte, richtet sich bei Lernsoftware jedoch gegen deren Zweck: Lernen braucht Aufmerksamkeit, Werbung verkauft genau diese Aufmerksamkeit. Das Geschäftsmodell muss zum Produkt passen und echte Wege zu Nutzern und Zahlern eröffnen – sonst untergräbt die Finanzierung den Lernprozess, für den man das Werkzeug vermarktet.
+**Kosten und Zahlungsbereitschaft.** Herstellung und Pflege sind teuer, weil Softwareentwickler und Fachleute der Domäne gebraucht werden. Viele private Lernende, etwa Schüler und Studenten, zahlen wenig oder gar nicht. Spezialmärkte sind oft klein. Daraus entsteht der Druck, den Zugang günstig zu machen und die Einnahmen über die Zeit zu strecken.
+
+**SaaS statt Einmalkauf.** Monatliche oder jährliche Nutzung senkt in der Theorie die Einstiegshürde und gibt dem Anbieter planbare Einnahmen. Für den Lernenden bleibt der Betrag überschaubarer als ein hoher Kaufpreis. Das Gym aus Teil I bleibt der Gegenfall: Dort ist die Mitgliedschaft das übliche Modell, und der Zugang zur Trainingsumgebung wird laufend bezahlt.
+
+**Abo-Müdigkeit.** Das Mietmodell ist am Markt angekommen. Ein weiteres Lern-Abo konkurriert mit Streaming, Gaming und ähnlichen Abos. Wer bereits mehrere Abonnements bezahlt, prüft ein zusätzliches besonders genau. Planbare Einnahmen entstehen nur, wenn das Abo für den Kunden nachvollziehbar bleibt.
+
+**Freemium und Werbung.** Viele Plattformen bieten eine kostenlose Basis und ein bezahltes Premium. Werbung finanziert die freie Nutzung. Wer werbefrei lernen will, wird Premiumkunde. Bei Nachrichten oder Spielen ist das oft nur lästig. Bei Lernsoftware richtet es sich gegen den Zweck: Lernen braucht Aufmerksamkeit, Werbung verkauft genau diese Aufmerksamkeit. Das Modell zielt dann darauf, den Nutzer ins Premium zu bringen, und stört unterwegs den Lernprozess.
+
+**Institutionelle Lizenz oder Abo.** Schulen, Hochschulen und Sprachschulen können die Software klassen- oder kursweise erwerben. Das ist eine andere Finanzierungsform als das private Abo und folgt aus Teil II: Die Einrichtung ist Kunde, die Lernenden sind Nutzer. Auch hier sind Budgets knapp, und das Lehrbuch bleibt die günstigere Alternative. Die Lizenz trägt nur, wenn der Mehrwert für den Unterricht die Kosten rechtfertigt.
+
+**Förderung und Open Source.** Förderer, Stiftungen oder Unternehmen können Entwicklung und Betrieb tragen, ohne selbst zu lernen. Nutzer und Kunde fallen dann auseinander. Open-Source-Projekte zeigen, dass Finanzierung auch über mittelbaren Nutzen laufen kann. Für Teil III zählt diese Form als Geschäftsmodell, nicht als neue Kundentypen-Karte.
+
+Das Geschäftsmodell muss zum Produkt passen und echte Wege zu Nutzern und Zahlern eröffnen. Sonst untergräbt die Finanzierung den Lernprozess, für den man das Werkzeug vermarktet. Prüffrage für jede Form: Trägt sie das Lernen, oder verschiebt sie den Anreiz auf Aufmerksamkeit, Bindung oder einen möglichst niedrigen Einstieg?
 
 ---
 

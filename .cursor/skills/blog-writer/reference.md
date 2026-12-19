@@ -27,7 +27,7 @@ mein-page-id:
   en: english-slug-without-date
 ```
 
-Beispiel bestehend: `strukturierte-dokumentation` → DE `strukturierte-dokumentation`, EN `why-structured-documentation`.
+Beispiel bestehend: `wissen-als-unternehmensressource` → DE `wissen-als-unternehmensressource`, EN `knowledge-as-a-business-asset`.
 
 ## Interne Link-Ziele (häufig)
 
@@ -43,9 +43,11 @@ Links im Markdown wie in bestehenden Drafts: absolute Pfade ab Root, z. B. `[Wis
 | Vermeiden | Stattdessen |
 |-----------|----------------|
 | Gedankenstrich `—` | Punkt, Komma, oder Bindestrich in Komposita |
-| Umdeutung „Das ist nicht X, das ist Y“ / „weniger um X als um Y“ | Positive Formulierung oder zwei klare Aussagen; normales „nicht …, sondern …“ ohne Umdeutung ist ok |
+| Umdeutung „Das ist nicht X, das ist Y“ / „Es geht nicht um X, es geht um Y“ / „weniger um X als um Y“ | Positive Formulierung oder zwei klare Aussagen. Normales „nicht …, sondern …“ stehen lassen, auch bei Abgrenzung oder Einschränkung |
 | „nicht nur X“ / „mehr als nur X“ | Eigene Aussage positiv und vollständig |
 | Abgehackte Kurzätze als Absatzpointe | Vollständige erklärende Sätze |
+| These. Beispiel. These. Neue Frage. | Anschluss an den vorigen Gedanken; offene Frage weiterreichen |
+| Beispiel ohne Lage, als sei nichts verständlich | Lage nennen, schon Verständliches zeigen, fehlende Zuordnung benennen |
 | „man“ / Genderstern / Doppelpunktinnen | Generisches Maskulinum |
 | Agentur-Floskeln, Feature-Listen als Verkauf | Konkrete Situation, Entscheidung, Folge |
 

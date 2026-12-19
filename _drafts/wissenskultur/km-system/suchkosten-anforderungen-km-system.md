@@ -1,16 +1,18 @@
 # Suchkosten und Anforderungen an ein KM-System
 
-Status: Argumente / Notizen, nicht ausformuliert  
-Anschluss: letzter KM-Artikel *Das Schmiermittel für gutes Wissensmanagement*  
-Eigener Artikel, nicht identisch mit dem Post *Kontext als Ordnungsprinzip von Wissen*. Der Kontext-Post kann später quer verlinken (Silos, Redundanz, Source of Truth).
+Status: **Draft** / Argumente, nicht ausformuliert  
+Zuletzt online: *Kontext als Ordnungsprinzip von Wissen*  
+Suchkosten sind im Schmiermittel-Post angelegt. Der Kontext-Post kann später quer verlinken (Silos, Redundanz, Source of Truth).  
+Noch nicht entschieden, ob dieser Stoff und [`km-system-struktur.md`](km-system-struktur.md) ein Artikel oder zwei werden.
 
 ---
 
 ## Anschluss
 
-- Letzter Text: Reibung im Wissensmanagement; Kosten vor allem **Suchkosten**; Gegenmittel **Transparenz** (welches Wissen existiert, wo es liegt, wer zugreifen darf).
-- Offen geblieben: *Wie* senkt ein System diese Kosten? Nicht noch einmal Gatekeeping/Transparenz wiederholen.
-- Brücke: Transparenz allein reicht nicht. Ein KM-System muss Suchkosten senken. Senkt es sie nicht oder erhöht es sie durch seine Beschaffenheit, läuft es seinem Zweck entgegen.
+- Schmiermittel-Post: Reibung im Wissensmanagement; Kosten vor allem **Suchkosten**; Gegenmittel **Transparenz** (welches Wissen existiert, wo es liegt, wer zugreifen darf).
+- Kontext-Post: Wissen braucht Zusammenhänge; als Nächstes ist die Struktur und ihre Abbildung in einem KM-System angekündigt.
+- Offen geblieben: *Wie* senkt ein System diese Kosten? Gatekeeping und Transparenz nicht wiederholen.
+- Brücke: Transparenz und Kontext allein senken die Suchkosten noch nicht. Ein KM-System muss sie senken. Senkt es sie nicht oder erhöht es sie durch seine Beschaffenheit, läuft es seinem Zweck entgegen.
 
 ## These
 
@@ -62,7 +64,7 @@ Nicht-Ziel / Abgrenzung:
 
 ## Argumentationskette (für späteren Text)
 
-1. Anschluss Schmiermittel: vermeidbare Reibung = Suchkosten.
+1. Anschluss: Schmiermittel hat Suchkosten als Reibung angelegt; der Kontext-Post hat die Ordnung des Wissens über Zusammenhänge beschrieben.
 2. These: KM hat den Zweck, diese Kosten zu senken.
 3. Marktbild: Feature-Wachstum und Integration aller Wissensaustausch-Kanäle.
 4. Gegenthese: eine Kernaufgabe sehr gut (finden und einordnen).
@@ -70,7 +72,7 @@ Nicht-Ziel / Abgrenzung:
 6. Prüffrage für Features.
 7. Formatbindung, kein Drift durch Fremdformate.
 8. Einmaligkeit; extern nur als Verweis, nicht als Kopie.
-9. Schluss: KM, das Suchkosten nicht senkt oder neu erzeugt, verfehlt seinen Zweck. Offen halten für späteren Text über Kontexte/DocsOps oder Suche im Detail – nicht in diesem Artikel alles vermischen.
+9. Schluss: KM, das Suchkosten nicht senkt oder neu erzeugt, verfehlt seinen Zweck. Struktur, Source of Truth für Wissensquellen und DocsOps gehören in [`km-system-struktur.md`](km-system-struktur.md), sofern daraus ein eigener Text wird. Suche im Detail ebenfalls offen halten.
 
 ## Offene Punkte vor dem Ausformulieren
 

@@ -21,13 +21,13 @@ kontext-als-ordnungsprinzip-von-wissen:
   de: kontext-als-ordnungsprinzip-von-wissen
   en: context-as-an-organizing-principle-of-knowledge
 
+die-doppelrolle-eines-wissensmanagement-systems:
+  de: die-doppelrolle-eines-wissensmanagement-systems
+  en: the-dual-role-of-a-knowledge-management-system
+
 dokumentationsschuld:
   de: dokumentationsschuld
   en: recognizing-documentation-debt
-
-strukturierte-dokumentation:
-  de: strukturierte-dokumentation
-  en: why-structured-documentation
 
 abschied-bajkal:
   de: abschied-von-bajkal-ausblick-auf-den-nachfolger
@@ -56,6 +56,10 @@ lernsoftware-vermarkten-I:
 lernsoftware-vermarkten-II:
   de: lernsoftware-vermarkten-II-nutzer-kunde-entscheider
   en: marketing-learning-software-II-users-customers-decision-makers
+
+lernsoftware-vermarkten-III:
+  de: lernsoftware-vermarkten-III-geschaeftsmodelle-im-vergleich
+  en: marketing-learning-software-III-comparing-business-models
 
 digital-lernen-I:
   de: digital-lernen-I-eine-webapp-für-russisch-sprachschueler

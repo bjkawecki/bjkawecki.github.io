@@ -1,0 +1,28 @@
+---
+description: Fordert flüssige Übergänge und Beispiele mit erkennbarem Restverständnis und fehlender Zuordnung
+globs: _posts/**/*.md,_drafts/**/*.md,_projects/**/*.md,_data/**/strings.yml
+alwaysApply: false
+---
+
+# Textfluss und Beispiele
+
+Absätze und Abschnitte führen den vorigen Gedanken weiter. Ein neuer Block beginnt mit dem Anschluss.
+
+## Übergänge
+
+- Jeder Absatz nimmt etwas aus dem vorigen auf.
+- Abschnittsenden reichen die offene Frage des nächsten Abschnitts weiter.
+- Die Kernthese nicht nach jedem Block erneut setzen.
+- Ein Beispiel, das später wieder auftaucht, früh konkret machen und durch den Text tragen.
+
+**Schlecht:** These. Beispiel. These. Neue Überschrift. Neue Frage.  
+**Gut:** Der Satz zeigt eine Lücke. Dieselbe Lücke stellt sich bei einem ganzen Dokument.
+
+## Beispiele
+
+Ein Beispiel nennt zuerst die Lage und das, was der Leser schon versteht. Danach fehlen die entscheidenden Angaben.
+
+**Schlecht:** Wer „Die Freigabe erfolgt nach der Prüfung“ liest, weiß noch nicht, welche Prüfung gemeint ist.  
+**Gut:** In einer Prozessbeschreibung liest jemand diesen Satz und versteht die Reihenfolge. Offen bleibt, welche Freigabe gemeint ist, etwa die eines Releases oder einer Änderung.
+
+Ohne Lage wirkt das Beispiel wie ein Rätsel. Ohne das schon Verständliche wirkt es, als sei die Aussage insgesamt unverständlich.
